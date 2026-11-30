@@ -1,4 +1,4 @@
-FROM postgres:18
+FROM postgres:19
 
 # Install PgBouncer, Supervisor, and gettext-base (for envsubst templating)
 RUN apt-get update && apt-get install -y pgbouncer supervisor gettext-base && rm -rf /var/lib/apt/lists/*
